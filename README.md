@@ -15,6 +15,11 @@
 </p>
 
 <p align="center">
+  ⭐ <b>Help others find this page: star this repo.</b><br>
+  GitHub ranks search results by stars, so every star puts PlanetEar in front of the next person searching for a God's Eye View they can carry in their pocket. It takes one click and it's the best way to support an independent app.
+</p>
+
+<p align="center">
   <a href="https://planetear.app">Website</a> ·
   <a href="https://planetear.app/gods-eye-view/">How it compares to God's Eye View</a> ·
   <a href="https://planetear.app/live-cameras/">Live cameras</a> ·
