@@ -5,7 +5,8 @@
 <h1 align="center">PlanetEar: God's Eye View for iPhone, iPad and Mac</h1>
 
 <p align="center">
-  <b>A God's eye view of the living planet, as a native iOS app.</b><br>
+  <b>A finished, working God's Eye View for your pocket. On the App Store today.</b><br>
+  No API keys, no setup, no server. Install it and it works.<br>
   Live aircraft, ships, satellites, the ISS, earthquakes, wildfires, weather and 80,000+ public cameras on a cinematic 3D Earth, plus the whole Solar System.<br>
   Free on the App Store. No account. No sign-in. No tracking.
 </p>
